@@ -13,7 +13,12 @@ let package = Package(
         ),
     ],
     dependencies: [
-        .package(url: "https://github.com/wxxsw/GSPlayer.git", from: "0.2.29"),
+//        .package(url: "https://github.com/wxxsw/GSPlayer.git", from: "0.2.29"),
+        .package(
+            url: "https://github.com/Citrus9/GSPlayer.git",
+            branch: "my-changes"   // or "main" if you pushed there
+        ),
+        
     ],
     targets: [
         .target(
